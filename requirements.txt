@@ -1,0 +1,9 @@
+streamlit>=1.0
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly==5.24.1
+openpyxl
+altair<5
